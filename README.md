@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:4c1d95,100:f5b301&height=190&section=header&text=Satwik%20Bankapur&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Backend%20Engineer%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Distributed%20Systems&descSize=16&descAlignY=58&animation=fadeIn" alt="Satwik Bankapur — AI and Backend Engineer" width="100%" />
+  <img src="./banner.svg" alt="Satwik Bankapur — AI and Backend Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -182,8 +182,8 @@ Bachelor of Technology in Computer Science and Engineering · 2023 – 2027
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=satwik-bankapur&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&theme=github_dark&bg_color=0d1117&title_color=a78bfa&icon_color=f5b301" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=satwik-bankapur&show_icons=true&hide_rank=true&hide_border=true&include_all_commits=true&title_color=6d28d9&icon_color=6d28d9" alt="GitHub statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=satwik-bankapur&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=a78bfa&icon_color=f5b301" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=satwik-bankapur&show_icons=true&hide_rank=true&hide_border=true&title_color=6d28d9&icon_color=6d28d9" alt="GitHub statistics" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=satwik-bankapur&layout=compact&langs_count=8&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=a78bfa&icon_color=f5b301" />
